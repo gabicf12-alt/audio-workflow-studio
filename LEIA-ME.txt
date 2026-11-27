@@ -1,0 +1,10 @@
+AUDIO WORKFLOW STUDIO — MOBILE 1.0
+
+1. Crie repositório público em https://github.com/new (ex.: audio-workflow-studio).
+2. Extraia o ZIP e envie os arquivos à raiz do repositório: index.html, manifest.webmanifest, sw.js, icon-192.png, icon-512.png e .nojekyll. Add file > Upload files > Commit changes na branch main. Não envie backups JSON de projetos.
+3. Settings > Pages > Deploy from a branch > main > / (root) > Save.
+4. Abra o endereço HTTPS exibido em Pages após a publicação.
+5. Android: Chrome > ⋮ > Instalar aplicativo ou Adicionar à tela inicial. iPhone: Safari > Compartilhar > Adicionar à Tela de Início.
+6. Abra com internet uma vez, verifique Configurações > Instalação e offline e teste em modo avião.
+
+Importe os JSON da versão desktop em Projetos > Importar projeto. Dados locais, sem sincronização automática. Exporte regularmente. Abertura visual de 1,2 s; som original sintetizado quando permitido. Para ouvir, use Configurações > Reproduzir abertura. Ajustes de áudio continuam manuais no Adobe.

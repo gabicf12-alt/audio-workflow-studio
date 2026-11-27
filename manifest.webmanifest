@@ -1,6 +1,6 @@
 {
   "id": "./",
-  "name": "Audio Workflow Studio",
+  "name": "Audio Studio",
   "short_name": "Audio Studio",
   "lang": "pt-BR",
   "start_url": "./",
@@ -21,5 +21,6 @@
       "type": "image/png",
       "purpose": "any maskable"
     }
-  ]
+  ],
+  "description": "Audio Workflow Studio — Assistente de pós-produção de áudio"
 }
